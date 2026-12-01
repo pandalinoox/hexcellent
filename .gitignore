@@ -41,3 +41,6 @@ callgrind.out.*
 # OS files
 .DS_Store
 Thumbs.db
+
+# Scripts
+./build_and_run
